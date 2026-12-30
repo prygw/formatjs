@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.1.1](https://github.com/formatjs/formatjs/compare/intl-messageformat@13.1.0...intl-messageformat@13.1.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **intl-messageformat:** format date and time skeletons in the configured time zone ([#8700](https://github.com/formatjs/formatjs/issues/8700)) ([180159e](https://github.com/formatjs/formatjs/commit/180159e20f4c5afdb27d49cc0da944834af78347))
+
 ## [13.1.0](https://github.com/formatjs/formatjs/compare/intl-messageformat@13.0.0...intl-messageformat@13.1.0) (2026-12-29)
 
 

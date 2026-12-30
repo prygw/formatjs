@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.1](https://github.com/formatjs/formatjs/compare/formatjs_intl_v2.3.0...formatjs_intl_v2.3.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **@formatjs/intl:** fall back when a compiled message is empty ([#8703](https://github.com/formatjs/formatjs/issues/8703)) ([44cfb84](https://github.com/formatjs/formatjs/commit/44cfb845d223f84add1f04f0f98d331070881ba1))
+
 ## [2.3.0](https://github.com/formatjs/formatjs/compare/formatjs_intl_v2.2.4...formatjs_intl_v2.3.0) (2026-12-29)
 
 

@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [8.6.3](https://github.com/formatjs/formatjs/compare/eslint-plugin-formatjs@8.6.2...eslint-plugin-formatjs@8.6.3) (2026-12-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @formatjs/ts-transformer bumped to 6.0.1
+
 ## [8.6.2](https://github.com/formatjs/formatjs/compare/eslint-plugin-formatjs@8.6.1...eslint-plugin-formatjs@8.6.2) (2026-12-29)
 
 

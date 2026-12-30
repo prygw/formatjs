@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.0.1](https://github.com/formatjs/formatjs/compare/@formatjs/ts-transformer@6.0.0...@formatjs/ts-transformer@6.0.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **@formatjs/ts-transformer:** keep spread attributes of JSX messages ([#8705](https://github.com/formatjs/formatjs/issues/8705)) ([ce3ad6e](https://github.com/formatjs/formatjs/commit/ce3ad6eb4c74daf6fc71c3a29d59e8d0cfad9eea))
+
 ## [6.0.0](https://github.com/formatjs/formatjs/compare/@formatjs/ts-transformer@5.0.0...@formatjs/ts-transformer@6.0.0) (2026-12-29)
 
 

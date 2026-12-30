@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.0.2](https://github.com/formatjs/formatjs/compare/react-intl@13.0.1...react-intl@13.0.2) (2026-12-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @formatjs/intl bumped to 6.2.5
+    * intl-messageformat bumped to 13.1.1
+
 ## [13.0.1](https://github.com/formatjs/formatjs/compare/react-intl@13.0.0...react-intl@13.0.1) (2026-12-29)
 
 

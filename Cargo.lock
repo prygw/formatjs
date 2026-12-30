@@ -672,7 +672,7 @@ dependencies = [
 
 [[package]]
 name = "formatjs_intl"
-version = "2.3.0"
+version = "2.3.1"
 dependencies = [
  "formatjs_icu_messageformat",
  "formatjs_intl_macros",
@@ -722,7 +722,7 @@ dependencies = [
 
 [[package]]
 name = "formatjs_intl_datetimeformat"
-version = "1.2.7"
+version = "1.2.8"
 dependencies = [
  "formatjs_intl_data",
  "formatjs_intl_getcanonicallocales",
@@ -736,7 +736,7 @@ dependencies = [
 
 [[package]]
 name = "formatjs_intl_datetimeformat_calendars"
-version = "1.0.10"
+version = "1.0.11"
 dependencies = [
  "formatjs_intl_datetimeformat",
  "miniz_oxide",
@@ -777,7 +777,7 @@ dependencies = [
 
 [[package]]
 name = "formatjs_intl_hermes"
-version = "0.5.8"
+version = "0.5.9"
 dependencies = [
  "formatjs_intl_collator",
  "formatjs_intl_datetimeformat",
@@ -863,7 +863,7 @@ dependencies = [
 
 [[package]]
 name = "formatjs_intl_relativetimeformat"
-version = "0.2.8"
+version = "0.2.9"
 dependencies = [
  "formatjs_intl_data",
  "formatjs_intl_getcanonicallocales",
@@ -877,7 +877,7 @@ dependencies = [
 
 [[package]]
 name = "formatjs_intl_segmenter"
-version = "1.0.5"
+version = "1.0.6"
 dependencies = [
  "formatjs_intl_getcanonicallocales",
  "formatjs_intl_locale",
@@ -937,7 +937,7 @@ dependencies = [
 
 [[package]]
 name = "formatjs_temporal"
-version = "2.0.10"
+version = "2.0.11"
 dependencies = [
  "formatjs_intl_datetimeformat_calendars",
  "miniz_oxide",

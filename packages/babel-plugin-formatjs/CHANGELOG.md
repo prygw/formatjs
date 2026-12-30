@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.0.14](https://github.com/formatjs/formatjs/compare/babel-plugin-formatjs@13.0.13...babel-plugin-formatjs@13.0.14) (2026-12-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @formatjs/ts-transformer bumped to 6.0.1
+
 ## [13.0.13](https://github.com/formatjs/formatjs/compare/babel-plugin-formatjs@13.0.12...babel-plugin-formatjs@13.0.13) (2026-12-29)
 
 
